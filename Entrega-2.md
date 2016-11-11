@@ -1,4 +1,4 @@
-### Para el usuario:
+### Para el usuario
 
 Los agregados de funcionalidad fueron menores. Se trabajó en corrección de errores y mejoras en el modelo.
 
